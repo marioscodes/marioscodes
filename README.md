@@ -1,3 +1,5 @@
+<img src="./banner.svg" width="100%" alt="Marios Fragakis">
+
 I'm Marios, a second-year computer science student at the University of Athens (NKUA).
 My interests lie in Linux, security, and AI alignment and safety, and lately those have
 started to overlap.
