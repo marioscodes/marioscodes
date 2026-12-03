@@ -1,16 +1,13 @@
-## Hi there 👋
+I'm Marios, a second-year computer science student at the University of Athens (NKUA).
+My interests lie in Linux, security, and AI alignment and safety, and lately those have
+started to overlap.
 
-<!--
-**marioscodes/marioscodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Locard](https://github.com/marioscodes/locard) is where they meet: a Linux sensor that
+notices when an autonomous AI agent is running on a machine from the way it spawns
+processes. It started as my part of a hackathon project, and I've decided to keep working on it since then.
+As agents get more capable, it is my opinion that knowing what they're actually doing on a system,
+rather than what they say they're doing, will matter more and more.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm looking for a software engineering internship for summer 2027, and I'm open to any
+area. You can reach me at marios.fragakis@gmail.com or on
+[LinkedIn](https://linkedin.com/in/marios-fragakis).
